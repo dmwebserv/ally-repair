@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T12:21:29.063Z",
+  "exportedAt": "2026-11-30T13:59:19.069Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -1222,6 +1222,19 @@
       "servings": 1,
       "useCount": 1,
       "lastUsedAt": "2026-11-25T14:26:27.481Z",
+      "pinned": false
+    },
+    {
+      "id": "5ebd01a9-e2a2-49d1-b6ac-1bac4133cb62",
+      "name": "Ceasar Wrap",
+      "calories": 449,
+      "protein": 19.8,
+      "carbs": 45.1,
+      "fat": 20.6,
+      "servings": 1,
+      "barcode": "03061565",
+      "useCount": 1,
+      "lastUsedAt": "2026-11-30T13:59:14.224Z",
       "pinned": false
     }
   ],
@@ -4250,6 +4263,17 @@
           "servings": 1,
           "barcode": "5060811384084",
           "loggedAt": "2026-11-30T12:21:25.061Z"
+        },
+        {
+          "name": "Ceasar Wrap",
+          "calories": 449,
+          "protein": 19.8,
+          "carbs": 45.1,
+          "fat": 20.6,
+          "servings": 1,
+          "barcode": "03061565",
+          "id": "8b634124-12f7-4310-9680-ed7e059ac7d7",
+          "loggedAt": "2026-11-30T13:59:14.224Z"
         }
       ]
     }
