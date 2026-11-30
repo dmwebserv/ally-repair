@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T12:21:21.962Z",
+  "exportedAt": "2026-11-30T12:21:29.063Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -1042,8 +1042,8 @@
       "fat": 6,
       "servings": 1,
       "barcode": "5060811384084",
-      "useCount": 2,
-      "lastUsedAt": "2026-11-19T15:26:40.570Z",
+      "useCount": 3,
+      "lastUsedAt": "2026-11-30T12:21:25.061Z",
       "pinned": false
     },
     {
@@ -4239,6 +4239,17 @@
           "fat": 0.6,
           "servings": 1,
           "loggedAt": "2026-11-30T12:21:17.960Z"
+        },
+        {
+          "id": "3ceea329-7873-4383-be3a-fda487e40086",
+          "name": "Grenade High Protein Oreo",
+          "calories": 136,
+          "protein": 12,
+          "carbs": 12,
+          "fat": 6,
+          "servings": 1,
+          "barcode": "5060811384084",
+          "loggedAt": "2026-11-30T12:21:25.061Z"
         }
       ]
     }
