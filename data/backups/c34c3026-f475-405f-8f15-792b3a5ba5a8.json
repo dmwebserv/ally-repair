@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T13:32:54.091Z",
+  "exportedAt": "2026-12-01T13:33:13.574Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -188,8 +188,8 @@
       "carbs": 0,
       "fat": 8.8,
       "servings": 1,
-      "useCount": 4,
-      "lastUsedAt": "2026-11-10T13:18:36.488Z",
+      "useCount": 5,
+      "lastUsedAt": "2026-12-01T13:33:05.355Z",
       "pinned": false,
       "barcode": "4069365353837"
     },
@@ -4315,6 +4315,17 @@
           "barcode": "4061459436792",
           "id": "ad4e616e-691a-4e3b-938a-6f5ff10774d7",
           "loggedAt": "2026-12-01T13:32:47.500Z"
+        },
+        {
+          "name": "PROTEIN EGG SNACK POT",
+          "calories": 114,
+          "protein": 11,
+          "carbs": 0,
+          "fat": 8.8,
+          "servings": 1,
+          "barcode": "4069365353837",
+          "id": "af532522-d90d-402c-b7f8-e102047fe4fd",
+          "loggedAt": "2026-12-01T13:33:05.355Z"
         }
       ]
     }
