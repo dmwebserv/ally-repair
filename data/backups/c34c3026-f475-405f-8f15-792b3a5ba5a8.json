@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T13:33:13.574Z",
+  "exportedAt": "2026-12-01T13:33:19.243Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -1118,8 +1118,8 @@
       "fat": 7.6,
       "servings": 1,
       "barcode": "4088600179698",
-      "useCount": 2,
-      "lastUsedAt": "2026-11-09T13:31:11.500Z",
+      "useCount": 3,
+      "lastUsedAt": "2026-12-01T13:33:13.894Z",
       "pinned": false
     },
     {
@@ -4326,6 +4326,17 @@
           "barcode": "4069365353837",
           "id": "af532522-d90d-402c-b7f8-e102047fe4fd",
           "loggedAt": "2026-12-01T13:33:05.355Z"
+        },
+        {
+          "name": "Chicken & Sweet corn with Seasoned Mayo - Eat Go",
+          "calories": 356,
+          "protein": 22,
+          "carbs": 47.6,
+          "fat": 7.6,
+          "servings": 1,
+          "barcode": "4088600179698",
+          "id": "f5bdd916-0ade-4bdf-9eca-867a18169948",
+          "loggedAt": "2026-12-01T13:33:13.894Z"
         }
       ]
     }
