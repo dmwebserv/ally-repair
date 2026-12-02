@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T13:33:19.243Z",
+  "exportedAt": "2026-12-02T13:20:14.967Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -1248,6 +1248,18 @@
       "barcode": "7622202233166",
       "useCount": 1,
       "lastUsedAt": "2026-11-30T15:49:10.113Z",
+      "pinned": false
+    },
+    {
+      "id": "c933417f-3b19-451b-875c-c2ce9fbbd83f",
+      "name": "Red Chilli Tortilla",
+      "calories": 343,
+      "protein": 16.3,
+      "carbs": 49.2,
+      "fat": 8.4,
+      "servings": 1,
+      "useCount": 1,
+      "lastUsedAt": "2026-12-02T13:20:09.906Z",
       "pinned": false
     }
   ],
@@ -4337,6 +4349,21 @@
           "barcode": "4088600179698",
           "id": "f5bdd916-0ade-4bdf-9eca-867a18169948",
           "loggedAt": "2026-12-01T13:33:13.894Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "entries": [
+        {
+          "name": "Red Chilli Tortilla",
+          "calories": 343,
+          "protein": 16.3,
+          "carbs": 49.2,
+          "fat": 8.4,
+          "servings": 1,
+          "id": "155653dc-ad3c-4303-aced-98774643f4f7",
+          "loggedAt": "2026-12-02T13:20:09.906Z"
         }
       ]
     }
