@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-03T13:03:50.540Z",
+  "exportedAt": "2026-12-03T13:04:01.531Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -1183,8 +1183,8 @@
       "fat": 4.5,
       "servings": 2,
       "barcode": "50187560",
-      "useCount": 1,
-      "lastUsedAt": "2026-11-13T13:00:36.699Z",
+      "useCount": 2,
+      "lastUsedAt": "2026-12-03T13:03:56.397Z",
       "pinned": false
     },
     {
@@ -4413,6 +4413,17 @@
           "barcode": "03222935",
           "id": "88fd21c3-9ed0-4990-8d0f-cb8289cfdf06",
           "loggedAt": "2026-12-03T13:03:36.326Z"
+        },
+        {
+          "name": "Cheestring",
+          "calories": 61,
+          "protein": 4.6,
+          "carbs": 0.5,
+          "fat": 4.5,
+          "servings": 2,
+          "barcode": "50187560",
+          "id": "4ed53bc9-5231-4b59-b0e5-279c43c6895f",
+          "loggedAt": "2026-12-03T13:03:56.397Z"
         }
       ]
     }
