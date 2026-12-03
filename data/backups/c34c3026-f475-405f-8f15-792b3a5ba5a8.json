@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-03T13:03:41.355Z",
+  "exportedAt": "2026-12-03T13:03:50.540Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -4403,17 +4403,6 @@
     {
       "date": "2026-12-03",
       "entries": [
-        {
-          "name": "Smoked Ham and Mature Cheddar Sub Roll",
-          "calories": 460,
-          "protein": 24.8,
-          "carbs": 52.1,
-          "fat": 16.6,
-          "servings": 1,
-          "barcode": "03222935",
-          "id": "e4d5a64a-3501-4996-89ca-e12a2d27a5d0",
-          "loggedAt": "2026-12-03T13:03:11.625Z"
-        },
         {
           "name": "Smoked Ham and Mature Cheddar Sub Roll",
           "calories": 441,
