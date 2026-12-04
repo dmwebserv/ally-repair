@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-03T13:04:21.110Z",
+  "exportedAt": "2026-12-04T13:36:27.836Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -504,8 +504,8 @@
       "carbs": 39.5,
       "fat": 12.5,
       "servings": 1,
-      "useCount": 5,
-      "lastUsedAt": "2026-11-13T13:00:49.412Z",
+      "useCount": 6,
+      "lastUsedAt": "2026-12-04T13:36:22.640Z",
       "pinned": false,
       "barcode": "5054402849366"
     },
@@ -4435,6 +4435,22 @@
           "barcode": "5060075672774",
           "id": "eca3a530-511f-4a0e-97ee-663f556b3d77",
           "loggedAt": "2026-12-03T13:04:16.099Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "entries": [
+        {
+          "name": "CHICKEN & BACON CAESAR SALAD",
+          "calories": 371,
+          "protein": 24.4,
+          "carbs": 39.5,
+          "fat": 12.5,
+          "servings": 1,
+          "barcode": "5054402849366",
+          "id": "d79ba47d-7225-48e3-988c-f83733f88d5a",
+          "loggedAt": "2026-12-04T13:36:22.640Z"
         }
       ]
     }
