@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T13:36:31.980Z",
+  "exportedAt": "2026-12-04T13:36:54.163Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -1273,6 +1273,19 @@
       "barcode": "03222935",
       "useCount": 2,
       "lastUsedAt": "2026-12-03T13:03:36.326Z",
+      "pinned": false
+    },
+    {
+      "id": "a97a87c1-b240-429d-852e-3a75e9860cf0",
+      "name": "HONEY ROAST HAM",
+      "calories": 28,
+      "protein": 5.28,
+      "carbs": 0.432,
+      "fat": 0.6,
+      "servings": 5,
+      "barcode": "5000128968010",
+      "useCount": 1,
+      "lastUsedAt": "2026-12-04T13:36:49.410Z",
       "pinned": false
     }
   ],
@@ -4462,6 +4475,17 @@
           "servings": 1,
           "barcode": "5060811384084",
           "loggedAt": "2026-12-04T13:36:27.978Z"
+        },
+        {
+          "name": "HONEY ROAST HAM",
+          "calories": 28,
+          "protein": 5.28,
+          "carbs": 0.432,
+          "fat": 0.6,
+          "servings": 5,
+          "barcode": "5000128968010",
+          "id": "55889b6d-01a2-4368-a812-c3bd06b64daa",
+          "loggedAt": "2026-12-04T13:36:49.410Z"
         }
       ]
     }
