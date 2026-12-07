@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T13:36:54.163Z",
+  "exportedAt": "2026-12-07T13:30:35.153Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -478,8 +478,8 @@
       "carbs": 44.2,
       "fat": 6.8,
       "servings": 1,
-      "useCount": 3,
-      "lastUsedAt": "2026-10-22T12:33:08.025Z",
+      "useCount": 4,
+      "lastUsedAt": "2026-12-07T13:30:30.394Z",
       "pinned": false,
       "barcode": "03054130"
     },
@@ -4486,6 +4486,22 @@
           "barcode": "5000128968010",
           "id": "55889b6d-01a2-4368-a812-c3bd06b64daa",
           "loggedAt": "2026-12-04T13:36:49.410Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "entries": [
+        {
+          "name": "Chicken & Sweetcorn",
+          "calories": 326,
+          "protein": 20.4,
+          "carbs": 44.2,
+          "fat": 6.8,
+          "servings": 1,
+          "barcode": "03054130",
+          "id": "64eef72c-8d9f-49d8-ae4d-269dc34e0ffc",
+          "loggedAt": "2026-12-07T13:30:30.394Z"
         }
       ]
     }
