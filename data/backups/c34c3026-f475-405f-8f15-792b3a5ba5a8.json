@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T13:30:43.172Z",
+  "exportedAt": "2026-12-07T14:52:47.482Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -491,8 +491,8 @@
       "carbs": 16.5,
       "fat": 0.99,
       "servings": 1,
-      "useCount": 5,
-      "lastUsedAt": "2026-12-03T13:04:16.099Z",
+      "useCount": 6,
+      "lastUsedAt": "2026-12-07T14:52:42.558Z",
       "pinned": false,
       "barcode": "5060075672774"
     },
@@ -4523,6 +4523,17 @@
           "fat": 3.5,
           "servings": 1,
           "loggedAt": "2026-12-07T13:30:39.170Z"
+        },
+        {
+          "name": "For Goodness Shakes Protein Chocolate",
+          "calories": 218,
+          "protein": 35,
+          "carbs": 16.5,
+          "fat": 0.99,
+          "servings": 1,
+          "barcode": "5060075672774",
+          "id": "c0ca9d97-0192-45ba-ba8c-582e04097f98",
+          "loggedAt": "2026-12-07T14:52:42.558Z"
         }
       ]
     }
