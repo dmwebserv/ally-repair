@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T13:30:35.153Z",
+  "exportedAt": "2026-12-07T13:30:43.172Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -127,8 +127,8 @@
       "carbs": 16,
       "fat": 3.5,
       "servings": 1,
-      "useCount": 9,
-      "lastUsedAt": "2026-11-17T13:59:36.423Z",
+      "useCount": 10,
+      "lastUsedAt": "2026-12-07T13:30:39.170Z",
       "pinned": true
     },
     {
@@ -188,8 +188,8 @@
       "carbs": 0,
       "fat": 8.8,
       "servings": 1,
-      "useCount": 5,
-      "lastUsedAt": "2026-12-01T13:33:05.355Z",
+      "useCount": 6,
+      "lastUsedAt": "2026-12-07T13:30:35.393Z",
       "pinned": false,
       "barcode": "4069365353837"
     },
@@ -4502,6 +4502,27 @@
           "barcode": "03054130",
           "id": "64eef72c-8d9f-49d8-ae4d-269dc34e0ffc",
           "loggedAt": "2026-12-07T13:30:30.394Z"
+        },
+        {
+          "id": "4614b5b4-03ce-4cad-b41c-97b9daaf2c91",
+          "name": "PROTEIN EGG SNACK POT",
+          "calories": 114,
+          "protein": 11,
+          "carbs": 0,
+          "fat": 8.8,
+          "servings": 1,
+          "barcode": "4069365353837",
+          "loggedAt": "2026-12-07T13:30:35.393Z"
+        },
+        {
+          "id": "311b165a-45e5-4027-9a71-c72f06bede93",
+          "name": "Salted Caramel Pro",
+          "calories": 142,
+          "protein": 15,
+          "carbs": 16,
+          "fat": 3.5,
+          "servings": 1,
+          "loggedAt": "2026-12-07T13:30:39.170Z"
         }
       ]
     }
