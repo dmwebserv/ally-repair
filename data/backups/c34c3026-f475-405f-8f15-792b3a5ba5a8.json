@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T14:52:47.482Z",
+  "exportedAt": "2026-12-08T13:15:26.143Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -127,8 +127,8 @@
       "carbs": 16,
       "fat": 3.5,
       "servings": 1,
-      "useCount": 10,
-      "lastUsedAt": "2026-12-07T13:30:39.170Z",
+      "useCount": 11,
+      "lastUsedAt": "2026-12-08T13:15:22.140Z",
       "pinned": true
     },
     {
@@ -4534,6 +4534,21 @@
           "barcode": "5060075672774",
           "id": "c0ca9d97-0192-45ba-ba8c-582e04097f98",
           "loggedAt": "2026-12-07T14:52:42.558Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "entries": [
+        {
+          "id": "48483c73-e180-485f-b95d-66a472145867",
+          "name": "Salted Caramel Pro",
+          "calories": 142,
+          "protein": 15,
+          "carbs": 16,
+          "fat": 3.5,
+          "servings": 1,
+          "loggedAt": "2026-12-08T13:15:22.140Z"
         }
       ]
     }
