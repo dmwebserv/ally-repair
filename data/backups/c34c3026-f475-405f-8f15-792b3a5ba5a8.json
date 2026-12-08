@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-08T13:15:34.551Z",
+  "exportedAt": "2026-12-08T13:15:40.318Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -661,8 +661,8 @@
       "carbs": 39.9,
       "fat": 10.7,
       "servings": 1,
-      "useCount": 11,
-      "lastUsedAt": "2026-11-24T15:49:48.064Z",
+      "useCount": 12,
+      "lastUsedAt": "2026-12-08T13:15:36.316Z",
       "pinned": true
     },
     {
@@ -4560,6 +4560,16 @@
           "barcode": "4061461647353",
           "id": "65b6a521-eae2-4671-8c52-fcab6b0870c6",
           "loggedAt": "2026-12-08T13:15:28.954Z"
+        },
+        {
+          "id": "784a446d-8e09-433d-b134-cff20a50a1c9",
+          "name": "Katsu Noodles",
+          "calories": 415,
+          "protein": 35.3,
+          "carbs": 39.9,
+          "fat": 10.7,
+          "servings": 1,
+          "loggedAt": "2026-12-08T13:15:36.316Z"
         }
       ]
     }
