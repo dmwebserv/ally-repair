@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-08T13:15:40.318Z",
+  "exportedAt": "2026-12-09T13:02:23.364Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -276,8 +276,8 @@
       "carbs": 16.4,
       "fat": 4.6,
       "servings": 1,
-      "useCount": 28,
-      "lastUsedAt": "2026-12-02T15:22:13.449Z",
+      "useCount": 29,
+      "lastUsedAt": "2026-12-09T13:02:19.362Z",
       "pinned": true
     },
     {
@@ -4570,6 +4570,21 @@
           "fat": 10.7,
           "servings": 1,
           "loggedAt": "2026-12-08T13:15:36.316Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "entries": [
+        {
+          "id": "345f7bd7-bd33-4d5d-9051-d596d9468222",
+          "name": "Choc Cereal Yog",
+          "calories": 229,
+          "protein": 30.1,
+          "carbs": 16.4,
+          "fat": 4.6,
+          "servings": 1,
+          "loggedAt": "2026-12-09T13:02:19.362Z"
         }
       ]
     }
