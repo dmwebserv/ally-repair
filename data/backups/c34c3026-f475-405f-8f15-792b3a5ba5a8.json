@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-09T13:02:38.924Z",
+  "exportedAt": "2026-12-09T16:31:02.752Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -19,8 +19,8 @@
       "carbs": 7,
       "fat": 0.6,
       "servings": 1,
-      "useCount": 25,
-      "lastUsedAt": "2026-12-02T15:22:11.393Z",
+      "useCount": 26,
+      "lastUsedAt": "2026-12-09T16:30:58.750Z",
       "pinned": true
     },
     {
@@ -4606,6 +4606,16 @@
           "servings": 1,
           "barcode": "10820339",
           "loggedAt": "2026-12-09T13:02:34.922Z"
+        },
+        {
+          "id": "37764935-3f16-4127-b847-d91fd86928f3",
+          "name": "Strawb Pro Yog",
+          "calories": 139,
+          "protein": 25,
+          "carbs": 7,
+          "fat": 0.6,
+          "servings": 1,
+          "loggedAt": "2026-12-09T16:30:58.750Z"
         }
       ]
     }
