@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-09T13:02:23.364Z",
+  "exportedAt": "2026-12-09T13:02:32.499Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -1016,8 +1016,8 @@
       "carbs": 0.5,
       "fat": 4.3,
       "servings": 1,
-      "useCount": 3,
-      "lastUsedAt": "2026-10-29T10:16:15.784Z",
+      "useCount": 4,
+      "lastUsedAt": "2026-12-09T13:02:28.497Z",
       "pinned": false
     },
     {
@@ -4585,6 +4585,16 @@
           "fat": 4.6,
           "servings": 1,
           "loggedAt": "2026-12-09T13:02:19.362Z"
+        },
+        {
+          "id": "fbb2e8b9-4eea-43a9-9bcb-29f747953601",
+          "name": "Cheese A Peel",
+          "calories": 62,
+          "protein": 5.3,
+          "carbs": 0.5,
+          "fat": 4.3,
+          "servings": 1,
+          "loggedAt": "2026-12-09T13:02:28.497Z"
         }
       ]
     }
