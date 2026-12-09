@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-09T13:02:32.499Z",
+  "exportedAt": "2026-12-09T13:02:38.924Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -928,8 +928,8 @@
       "fat": 3.5,
       "servings": 1,
       "barcode": "10820339",
-      "useCount": 5,
-      "lastUsedAt": "2026-11-05T13:27:58.043Z",
+      "useCount": 6,
+      "lastUsedAt": "2026-12-09T13:02:34.922Z",
       "pinned": false
     },
     {
@@ -4595,6 +4595,17 @@
           "fat": 4.3,
           "servings": 1,
           "loggedAt": "2026-12-09T13:02:28.497Z"
+        },
+        {
+          "id": "6f5f1476-e11b-4302-a0e0-f474856183d7",
+          "name": "Milk Chocolate Jaffa Orange Protein Bar",
+          "calories": 140,
+          "protein": 15,
+          "carbs": 15,
+          "fat": 3.5,
+          "servings": 1,
+          "barcode": "10820339",
+          "loggedAt": "2026-12-09T13:02:34.922Z"
         }
       ]
     }
