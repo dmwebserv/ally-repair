@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-09T16:31:02.752Z",
+  "exportedAt": "2026-12-10T18:39:39.189Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -19,8 +19,8 @@
       "carbs": 7,
       "fat": 0.6,
       "servings": 1,
-      "useCount": 26,
-      "lastUsedAt": "2026-12-09T16:30:58.750Z",
+      "useCount": 27,
+      "lastUsedAt": "2026-12-10T18:39:34.921Z",
       "pinned": true
     },
     {
@@ -276,8 +276,8 @@
       "carbs": 16.4,
       "fat": 4.6,
       "servings": 1,
-      "useCount": 29,
-      "lastUsedAt": "2026-12-09T13:02:19.362Z",
+      "useCount": 30,
+      "lastUsedAt": "2026-12-10T18:39:35.547Z",
       "pinned": true
     },
     {
@@ -4616,6 +4616,31 @@
           "fat": 0.6,
           "servings": 1,
           "loggedAt": "2026-12-09T16:30:58.750Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "entries": [
+        {
+          "id": "963a1a5e-6b00-4eb6-af2f-3be94ae30799",
+          "name": "Strawb Pro Yog",
+          "calories": 139,
+          "protein": 25,
+          "carbs": 7,
+          "fat": 0.6,
+          "servings": 1,
+          "loggedAt": "2026-12-10T18:39:34.921Z"
+        },
+        {
+          "id": "2a53cb6c-9a8e-46d8-b648-3531211dd501",
+          "name": "Choc Cereal Yog",
+          "calories": 229,
+          "protein": 30.1,
+          "carbs": 16.4,
+          "fat": 4.6,
+          "servings": 1,
+          "loggedAt": "2026-12-10T18:39:35.547Z"
         }
       ]
     }
