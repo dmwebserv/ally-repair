@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-10T18:39:39.189Z",
+  "exportedAt": "2026-12-14T15:39:48.995Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -276,8 +276,8 @@
       "carbs": 16.4,
       "fat": 4.6,
       "servings": 1,
-      "useCount": 30,
-      "lastUsedAt": "2026-12-10T18:39:35.547Z",
+      "useCount": 31,
+      "lastUsedAt": "2026-12-14T15:39:44.992Z",
       "pinned": true
     },
     {
@@ -1016,8 +1016,8 @@
       "carbs": 0.5,
       "fat": 4.3,
       "servings": 1,
-      "useCount": 4,
-      "lastUsedAt": "2026-12-09T13:02:28.497Z",
+      "useCount": 5,
+      "lastUsedAt": "2026-12-14T15:39:41.833Z",
       "pinned": false
     },
     {
@@ -4641,6 +4641,31 @@
           "fat": 4.6,
           "servings": 1,
           "loggedAt": "2026-12-10T18:39:35.547Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "entries": [
+        {
+          "id": "313b098e-0527-415d-b5e8-757afe061ede",
+          "name": "Cheese A Peel",
+          "calories": 62,
+          "protein": 5.3,
+          "carbs": 0.5,
+          "fat": 4.3,
+          "servings": 1,
+          "loggedAt": "2026-12-14T15:39:41.833Z"
+        },
+        {
+          "id": "6a9656b7-7a91-4a58-a24e-1f1c333fee93",
+          "name": "Choc Cereal Yog",
+          "calories": 229,
+          "protein": 30.1,
+          "carbs": 16.4,
+          "fat": 4.6,
+          "servings": 1,
+          "loggedAt": "2026-12-14T15:39:44.992Z"
         }
       ]
     }
