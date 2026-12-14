@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-14T15:40:05.848Z",
+  "exportedAt": "2026-12-14T15:40:33.646Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -1299,6 +1299,19 @@
       "barcode": "4251097421520",
       "useCount": 1,
       "lastUsedAt": "2026-12-14T15:40:00.734Z",
+      "pinned": false
+    },
+    {
+      "id": "4fe04ec7-c1d1-4bff-a0dc-05f922a36687",
+      "name": "Pigs Under Blankets Sandwich",
+      "calories": 502,
+      "protein": 19.7,
+      "carbs": 55.8,
+      "fat": 21.5,
+      "servings": 1,
+      "barcode": "5010525379388",
+      "useCount": 1,
+      "lastUsedAt": "2026-12-14T15:40:28.412Z",
       "pinned": false
     }
   ],
@@ -4690,6 +4703,17 @@
           "barcode": "4251097421520",
           "id": "2c1b073d-64d8-48b2-9513-8b4e111fd912",
           "loggedAt": "2026-12-14T15:40:00.734Z"
+        },
+        {
+          "name": "Pigs Under Blankets Sandwich",
+          "calories": 502,
+          "protein": 19.7,
+          "carbs": 55.8,
+          "fat": 21.5,
+          "servings": 1,
+          "barcode": "5010525379388",
+          "id": "e3dfcef1-11f7-4278-a0b0-26d10c385dbb",
+          "loggedAt": "2026-12-14T15:40:28.412Z"
         }
       ]
     }
