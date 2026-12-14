@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-14T15:39:48.995Z",
+  "exportedAt": "2026-12-14T15:40:05.848Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -1286,6 +1286,19 @@
       "barcode": "5000128968010",
       "useCount": 1,
       "lastUsedAt": "2026-12-04T13:36:49.410Z",
+      "pinned": false
+    },
+    {
+      "id": "02991541-36c8-4401-a755-d4e7aa3aedc0",
+      "name": "Chicken Bites Tikka Flavour",
+      "calories": 84,
+      "protein": 8.3,
+      "carbs": 1.5,
+      "fat": 4.9,
+      "servings": 1,
+      "barcode": "4251097421520",
+      "useCount": 1,
+      "lastUsedAt": "2026-12-14T15:40:00.734Z",
       "pinned": false
     }
   ],
@@ -4666,6 +4679,17 @@
           "fat": 4.6,
           "servings": 1,
           "loggedAt": "2026-12-14T15:39:44.992Z"
+        },
+        {
+          "name": "Chicken Bites Tikka Flavour",
+          "calories": 84,
+          "protein": 8.3,
+          "carbs": 1.5,
+          "fat": 4.9,
+          "servings": 1,
+          "barcode": "4251097421520",
+          "id": "2c1b073d-64d8-48b2-9513-8b4e111fd912",
+          "loggedAt": "2026-12-14T15:40:00.734Z"
         }
       ]
     }
