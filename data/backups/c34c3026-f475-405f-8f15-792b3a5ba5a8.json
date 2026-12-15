@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-14T15:40:33.646Z",
+  "exportedAt": "2026-12-15T17:51:53.457Z",
   "profile": {
     "id": "c34c3026-f475-405f-8f15-792b3a5ba5a8",
     "name": "My log"
@@ -276,8 +276,8 @@
       "carbs": 16.4,
       "fat": 4.6,
       "servings": 1,
-      "useCount": 31,
-      "lastUsedAt": "2026-12-14T15:39:44.992Z",
+      "useCount": 32,
+      "lastUsedAt": "2026-12-15T17:51:44.998Z",
       "pinned": true
     },
     {
@@ -661,8 +661,8 @@
       "carbs": 39.9,
       "fat": 10.7,
       "servings": 1,
-      "useCount": 12,
-      "lastUsedAt": "2026-12-08T13:15:36.316Z",
+      "useCount": 13,
+      "lastUsedAt": "2026-12-15T17:51:46.408Z",
       "pinned": true
     },
     {
@@ -673,8 +673,8 @@
       "carbs": 4,
       "fat": 2,
       "servings": 1,
-      "useCount": 4,
-      "lastUsedAt": "2026-11-12T14:51:22.775Z",
+      "useCount": 5,
+      "lastUsedAt": "2026-12-15T17:51:49.454Z",
       "pinned": true
     },
     {
@@ -4714,6 +4714,41 @@
           "barcode": "5010525379388",
           "id": "e3dfcef1-11f7-4278-a0b0-26d10c385dbb",
           "loggedAt": "2026-12-14T15:40:28.412Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "entries": [
+        {
+          "id": "6a10d4d4-9cd3-4c26-8423-0884a6785a9d",
+          "name": "Choc Cereal Yog",
+          "calories": 229,
+          "protein": 30.1,
+          "carbs": 16.4,
+          "fat": 4.6,
+          "servings": 1,
+          "loggedAt": "2026-12-15T17:51:44.998Z"
+        },
+        {
+          "id": "c4cc9cc5-5cb6-443e-93df-62e22695fdc5",
+          "name": "Katsu Noodles",
+          "calories": 415,
+          "protein": 35.3,
+          "carbs": 39.9,
+          "fat": 10.7,
+          "servings": 1,
+          "loggedAt": "2026-12-15T17:51:46.408Z"
+        },
+        {
+          "id": "bf5c79e9-7488-4769-9220-dc0570923dd9",
+          "name": "Caramelised Biscuit Shake",
+          "calories": 153,
+          "protein": 30,
+          "carbs": 4,
+          "fat": 2,
+          "servings": 1,
+          "loggedAt": "2026-12-15T17:51:49.454Z"
         }
       ]
     }
